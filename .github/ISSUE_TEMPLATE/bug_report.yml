@@ -1,0 +1,41 @@
+name: Bug report
+description: Something doesn't work the way it should.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **Security problems don't belong here**: use the
+        repository's **Security** tab and choose **Report a vulnerability**.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Include the full error message, if there was one. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected to happen
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to make it happen again
+      description: Step by step, from opening the page or starting the program.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      description: For a program that doesn't run in a browser, your operating system.
+      placeholder: Firefox on an Android phone
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release, tag or commit, if you know it.

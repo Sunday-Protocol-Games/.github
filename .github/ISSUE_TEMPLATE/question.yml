@@ -1,0 +1,13 @@
+name: Question
+description: How the code works, or how to use it. Check the README first.
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you've tried
