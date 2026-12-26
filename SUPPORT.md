@@ -6,4 +6,4 @@ Sunday Protocol Games is very small. We answer as time allows, and can't promise
 - **A question about the code:** read the repository's README, then open a question.
 - **A security problem:** don't open an issue. Follow the [security policy](SECURITY.md).
 - **A question about the games, the books or an order:** that isn't handled on GitHub. Email
-  **hello@sundayprotocol.games**.
+  **office [at] sundayprotocol.games**.

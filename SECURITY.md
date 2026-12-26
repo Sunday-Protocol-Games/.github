@@ -6,7 +6,7 @@ Report security problems privately, not in a public issue. On GitHub, open the r
 **Security** tab and choose **Report a vulnerability**. Only the maintainers can see the report.
 
 If the repository has no **Report a vulnerability** button, email
-**security@sundayprotocol.games**.
+**security [at] sundayprotocol.games**.
 
 Include what you found, how to reproduce it, and what somebody could do with it.
 
