@@ -18,8 +18,10 @@ and whatever else turned out to be useful.
 ## Humans & Tax Evasion
 
 A roleplaying game in which demons get together once a week and pretend to be human beings, with
-jobs, and knees. For (im)mature audiences, 13 and up:
-[humansandtaxevasion.com](https://humansandtaxevasion.com).
+jobs, and knees: [humansandtaxevasion.com](https://humansandtaxevasion.com).
+
+For mature audiences, 18 and up.\*<br>
+<sub>\*There is nothing in here that would harm a 13-year-old. They just have not suffered enough to enjoy it.</sub>
 
 *Nothing has been released yet. Your request is important to us, and has been filed.*
 

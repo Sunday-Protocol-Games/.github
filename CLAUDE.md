@@ -41,7 +41,8 @@ The members-only page is a separate private repository, `.github-private`. Updat
   and `LICENSE.md` says, by path, what it covers and what is not licensed. No bare `LICENSE`: GitHub would label the whole repository
   Apache 2.0, which is wrong. Never call such a repository "open source" as a whole; its code is.
 - Fonts and other third-party material keep their own licenses and notices.
-- The line's age marking goes in the README: "For (im)mature audiences, 13 and up" for *Humans & Tax Evasion*.
+- The line's age marking goes in the README, with its footnote directly under it. For *Humans & Tax Evasion*: "For mature audiences,
+  18 and up.\*" and "\*There is nothing in here that would harm a 13-year-old. They just have not suffered enough to enjoy it."
 
 ## What stays fixed
 
