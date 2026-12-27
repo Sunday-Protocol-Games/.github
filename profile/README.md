@@ -23,7 +23,16 @@ jobs, and knees: [humansandtaxevasion.com](https://humansandtaxevasion.com).
 For mature audiences, 18 and up.\*<br>
 <sub>\*There is nothing in here that would harm a 13-year-old. They just have not suffered enough to enjoy it.</sub>
 
-*Nothing has been released yet. Your request is important to us, and has been filed.*
+These are free browser games in plain JavaScript, with no packages and nothing to install but Node.js. They're written to be read, so each
+README says which file to open to learn what.
+
+| Project | What it is |
+|---|---|
+| [hate-game-errand](https://github.com/Sunday-Protocol-Games/hate-game-errand) | *An Errand in Median*. A text adventure in which you have to mail one form before five o'clock |
+| [hate-game-minute](https://github.com/Sunday-Protocol-Games/hate-game-minute) | *Got a Minute?*. A blocky side-scroller about leaving work |
+| [hate-game-hold](https://github.com/Sunday-Protocol-Games/hate-game-hold) | *Hold, Please*. A game about waiting on hold |
+| [hate-game-dentist](https://github.com/Sunday-Protocol-Games/hate-game-dentist) | *Maximum Dentist*. Corridors in the first person, and a bill that nobody may take. There is no dentist |
+| [hate-game-help](https://github.com/Sunday-Protocol-Games/hate-game-help) | *H.E.L.P.*. You work at the front desk of Hell, and the contractor is here |
 
 ## Licensing
 
