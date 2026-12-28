@@ -50,6 +50,7 @@ The members-only page is a separate private repository, `.github-private`. Updat
 ## What stays fixed
 
 - The logos in `profile/assets/` come from the brand kit. Replace them with newer files from it; never redraw or edit them.
+- `profile/pictures/game-night.jpg` is a painting from the core sourcebook (`art/chapters/d-evening.png` there, AI-made), cropped.
 - `CODE_OF_CONDUCT.md` is the Contributor Covenant 3.0, verbatim except for how to report and the enforcement note, removed to
   accept the recommended process. Don't edit the rest.
 - ™, never ®. "Sunday Protocol Games" is always written in full.

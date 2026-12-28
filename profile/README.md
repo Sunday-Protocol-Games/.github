@@ -17,6 +17,11 @@ and whatever else turned out to be useful.
 
 ## Humans & Tax Evasion
 
+<p align="center">
+  <img src="pictures/game-night.jpg" alt="A painting in deadly earnest: five enormous demons in armor and chains laugh around a folding table in a suburban kitchen, with dice, pencils, mugs and character sheets. The kitchen stands on a ledge over Hell, and their castles burn outside the window." width="860">
+  <br><sub>Game night. The one who is on fire is playing an accountant.</sub>
+</p>
+
 A roleplaying game in which demons get together once a week and pretend to be human beings, with
 jobs, and knees: [humansandtaxevasion.com](https://humansandtaxevasion.com).
 
