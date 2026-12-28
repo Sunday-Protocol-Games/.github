@@ -19,13 +19,16 @@ The members-only page is a separate private repository, `.github-private`. Updat
 ## Adding a repository to the page
 
 1. Run `python3 scripts/scan-org.py`. It needs the GitHub CLI, signed in, and changes nothing.
-2. Add a row for each repository it says is missing, under its game line, replacing the "Nothing has been released yet" line:
+2. Add a row for each repository it says is missing, under its game line, in the table and in the boxes above it:
 
    ```
-   | Project | What it is |
-   |---|---|
-   | [hate-example](https://github.com/Sunday-Protocol-Games/hate-example) | One plain phrase, from the repository's own README |
+   | Project | What it is | Read it to learn |
+   |---|---|---|
+   | [hate-example](https://github.com/Sunday-Protocol-Games/hate-example) | One plain phrase, from the repository's own README | What its code teaches |
    ```
+
+   A game's box goes in `profile/covers/`, 400 pixels wide, made from its `art/cover.jpg`, with a description in its `alt`.
+   When a box changes, make it again.
 
 3. Do what it says a repository lacks. Changing settings needs a yes first.
 4. Run it again until it exits 0, then update `.github-private`.
