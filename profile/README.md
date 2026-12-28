@@ -33,6 +33,8 @@ README says which file to open to learn what.
 | [hate-game-hold](https://github.com/Sunday-Protocol-Games/hate-game-hold) | *Hold, Please*. A game about waiting on hold |
 | [hate-game-dentist](https://github.com/Sunday-Protocol-Games/hate-game-dentist) | *Maximum Dentist*. Corridors in the first person, and a bill that nobody may take. There is no dentist |
 | [hate-game-help](https://github.com/Sunday-Protocol-Games/hate-game-help) | *H.E.L.P.*. You work at the front desk of Hell, and the contractor is here |
+| [hate-game-hope](https://github.com/Sunday-Protocol-Games/hate-game-hope) | *Abandon Hope, All Ye Who Park Here*. A picture adventure, nine levels down, about getting the car |
+| [hate-game-damnation](https://github.com/Sunday-Protocol-Games/hate-game-damnation) | *Eminent Damnation*. A city builder in Hell. The citizens have complaints |
 
 ## Licensing
 
