@@ -45,8 +45,8 @@ For mature audiences, 18 and up.\*<br>
 
 <p align="center"><sub>None of these boxes exists. The games do, and they're free.</sub></p>
 
-Nothing is for sale in the games, and they collect nothing. Most of them can be played at
-[humansandtaxevasion.com/mine/play](https://humansandtaxevasion.com/mine/play/).
+Nothing is for sale in the games, and they collect nothing. To play one, download it:
+its README says how to start it on your own computer.
 
 ### Take one apart
 
